@@ -28,9 +28,9 @@ Parameters:
 ### Services
 ***
 ### WebSocketService
-Represents a single socket connection to our API that will be reused during the runtime of the application. It will initialize on a static scope to enforce no more than one connection per running app.
-This class contains all available events to which handlers can be added and/or removed at any time.
-#### Connected (property, get)
+A socket connection to our API that will be reused during the runtime of the application. It will initialize on a static scope to enforce no more than one connection per running app.
+This class contains all available socket events to which handlers can be added and/or removed at any time.
+#### Connected (property: get)
 Whether or not the socket is currently connected to the API.
 #### Connect
 Connects the socket globally in the app instance.
@@ -38,7 +38,7 @@ Connects the socket globally in the app instance.
 Disconnects the socket globally in the app instance.
 
 ### GpsService
-#### LocationChangedEvent
+#### LocationChangedEvent (event)
 Event called whenever the GPS has started and the current device's location changes.
 #### StartGps
 Start listening to location updates from the device's GPS. 
