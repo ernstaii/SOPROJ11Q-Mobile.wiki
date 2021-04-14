@@ -3,7 +3,7 @@ The codebase is structured using the Model, View, Viewmodel (MvvM) architecture.
 
 ## Xamarin.Forms project
 
-### ViewModel
+### ViewModels
 ***
 ### MapViewModel
 #### MyLocationUpdated
@@ -24,3 +24,23 @@ Gets all the loot from the database and updates the model field with it.
 
 Parameters:
 * gameId: game id to request loot from.
+
+### Services
+***
+### WebSocketService
+Represents a single socket connection to our API that will be reused during the runtime of the application. It will initialize on a static scope to enforce no more than one connection per running app.
+This class contains all available events to which handlers can be added and/or removed at any time.
+#### Connected (property, get)
+Whether or not the socket is currently connected to the API.
+#### Connect
+Connects the socket globally in the app instance.
+#### Disconnect
+Disconnects the socket globally in the app instance.
+
+### GpsService
+#### LocationChangedEvent
+Event called whenever the GPS has started and the current device's location changes.
+#### StartGps
+Start listening to location updates from the device's GPS. 
+#### GpsHasStarted
+Returns whether the app is currently listening to GPS location updates.
