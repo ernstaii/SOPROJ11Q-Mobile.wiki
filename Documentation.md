@@ -10,6 +10,9 @@ Enables/disables the touch of the user with the mapView
 Wether the game has ended
 #### MyLocationUpdated
 Action to execute when the device location has updated.
+
+Parameters:
+* newLocation: the new location that has been detected.
 #### SetMapView
 Sets the map view and initializes the map.
 #### StartIntervalTimer
@@ -18,9 +21,6 @@ Starts the timer that goes off 5 seconds before the game's interval duration.
 Stops the timer that goes off 5 seconds before the game's interval duration.
 #### IntervalUpdate
 Handles the game interval update.
-
-Parameters:
-* newLocation: the new location that has been detected.
 #### LimitMapViewport
 Ensures the map panning is limited to given number around a given center location.
 
