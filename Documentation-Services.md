@@ -1,3 +1,7 @@
+## Description
+This is the code documentation to the city game Hunted mobile app. This app provides a front-end to participants in the game and consumes an API through HTTP requests and a [Pusher](https://pusher.com/) socket connection to synchronise the game.
+The codebase is structured using the Model, View, Viewmodel (MvvM) architecture.
+
 ## Services
 ### WebSocketService
 A socket connection to our API that will be reused during the runtime of the application. It will initialize on a static scope to enforce no more than one connection per running app.
