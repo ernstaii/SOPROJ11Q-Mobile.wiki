@@ -17,6 +17,7 @@ Method that creates the user when the username is valid.
 #### ButtonSelectedCommand
 Method that navigates to the lobby with a new user.
 
+
 ### LobbyViewModel
 #### GameModel (property: get, set)
 Property for the model class Game
@@ -40,6 +41,7 @@ Navigates to the map page and approaches the main thread to manually achieve thi
 
 #### LoadUsers
 Asynchronious method which gets all the users from the repository and assigns them to the Users property.
+
 
 ### MainPageViewModel
 #### InviteKeyModel (property: set, get)
@@ -71,6 +73,7 @@ Calls the method to the next page and stores the right invite key in the model.
 
 #### NavigateToEnterUsernamePage
 Navigates to the EnterUsernamePage view.
+
 
 ### MapViewModel
 #### IsEnabled (property: get, set)
