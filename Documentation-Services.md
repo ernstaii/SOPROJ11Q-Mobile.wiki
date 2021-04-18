@@ -20,3 +20,15 @@ Event called whenever the GPS has started and the current device's location chan
 Start listening to location updates from the device's GPS. 
 #### GpsHasStarted
 Returns whether the app is currently listening to GPS location updates.
+
+### HttpClientRequestService
+#### Get
+Makes a Get request to the API and returns its response.
+
+Parameters:
+* path: The relative path to the request you want to make.
+#### GetAll
+This methode is exactly like the Get request, but it can be extended with pagination, filtering and sorting.
+
+Parameters:
+* path: The relative path to the request you want to make.
