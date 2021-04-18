@@ -91,3 +91,13 @@ Parameters:
 Gets the received value as a string.
 #### GetNumberValue
 Gets the received value as an int.
+
+### ValidationHelper
+A class to help validate input and display potential error message.
+
+#### IsFormValid
+Returns whether the given page provides valid input for the given model.
+
+Parameters:
+* model: the model object, can be any model.
+* page: the view object, can be any page.
