@@ -61,3 +61,33 @@ Gets the properties of a class and puts them in a FormUrlEncodedContent.
 
 Parameters:
 * parameters: the parameters to convert to FormUrlEncodedContent.
+### HttpClientResponse
+#### Status (property: get)
+Returns the response status code.
+#### IsSuccessful (property: get)
+Returns whether the status code means success.
+#### HasMultipleResults (property: get, set)
+Gets/sets whether this response expects an array value.
+#### ResponseMessage (property: get, set)
+Gets/sets the HTTP response message.
+#### ResponseContent (property: get, set)
+Gets/sets the raw response content.
+#### Item (property: get, set)
+The single value received from the request, as JObject (when HasMultipleResults is true).
+#### Items (property: get, set)
+The array value received from the request, as JArray (when HasMultipleResults is false).
+#### ErrorMessages (property: get, set)
+Any error message from the request are stored in here.
+#### MainErrorMessage (property: get, set)
+The most important error message in this response, if any.
+#### HasErrors (property: get)
+Returns whether there are any errors in this response.
+#### Convert
+Convert the response content to the correct format.
+
+Parameters:
+* request: the HTTP request to convert.
+#### GetStringValue
+Gets the received value as a string.
+#### GetNumberValue
+Gets the received value as an int.
