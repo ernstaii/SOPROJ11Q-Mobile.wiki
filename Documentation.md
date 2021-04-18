@@ -4,8 +4,20 @@ The codebase is structured using the Model, View, Viewmodel (MvvM) architecture.
 
 ## ViewModels
 ### MapViewModel
+#### IsEnabled (property: get, set)
+Enables/disables the touch of the user with the mapView
+#### GameHasEnded (property: get, set)
+Wether the game has ended
 #### MyLocationUpdated
 Action to execute when the device location has updated.
+#### SetMapView
+Sets the map view and initializes the map.
+#### StartIntervalTimer
+Starts the timer that goes off 5 seconds before the game's interval duration.
+#### StopIntervalTimer
+Stops the timer that goes off 5 seconds before the game's interval duration.
+#### IntervalUpdate
+Handles the game interval update.
 
 Parameters:
 * newLocation: the new location that has been detected.
