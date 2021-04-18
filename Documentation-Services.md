@@ -26,9 +26,38 @@ Returns whether the app is currently listening to GPS location updates.
 Makes a Get request to the API and returns its response.
 
 Parameters:
-* path: The relative path to the request you want to make.
+* path: the relative path to the request you want to make.
 #### GetAll
 This methode is exactly like the Get request, but it can be extended with pagination, filtering and sorting.
 
 Parameters:
-* path: The relative path to the request you want to make.
+* path: the relative path to the request you want to make.
+#### Create
+Makes a Create (Post) request to the API.
+
+Parameters:
+* path: the relative path to the request you want to make.
+* parameters: extra parameters to add to the request.
+#### Update:
+Makes an Update (Put) request to the API.
+
+Parameters:
+* path: the relative path to the request you want to make.
+* parameters: values to update. Can be an anonymous object.
+#### Delete
+Makes a Delete request to the API.
+
+Parameters:
+* path: the relative path to the request you want to make.
+#### GetUrl
+Prepares a URL with the IPAdress and API path.
+
+Parameters:
+* path: the relative path to the request you want to make.
+#### GetHttpClient
+Always returns a HttpClient with the DefaultHeaders "application/json".
+#### FormUrlEncodedContent
+Gets the properties of a class and puts them in a FormUrlEncodedContent.
+
+Parameters:
+* parameters: the parameters to convert to FormUrlEncodedContent.
