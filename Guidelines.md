@@ -1,6 +1,6 @@
-## Coding Guidelines (C#) (WIP)
+## Coding Guidelines (C#)
 - Indentations should use 4 spaces, not tabs.
-- There should be 1 empty line between methods.
+- There should be 1 empty line between every new block in a class, except for fields or single-line properties.
 - No Model should ever reference a View.
 - No View should ever reference a Model.
 - Code behind a View should do nothing other than bind to a ViewModel.
@@ -10,8 +10,7 @@
 - Rather than a `//TODO` comment, create a GitHub issue or a Taiga task.
 - Mark fields with `const` or `readonly` where possible.
 - A variable name should always describe its value. Aside from loop counters, ambiguous names such as `i` or `a` should be avoided. 
-- Use `static` only for `const` values or within valid design patterns.
-- Use properties ?
+- Use `static` only for `const` values or to handle external functionality like HTTP requests.
 - Bool variable names should always be confirming. Correct example: `something`, incorrect: `notSomething`.
 - Prefer condition-level `return` statements over root-level `return` statements. 
 - Avoid `return` statements not returning any value.
@@ -21,17 +20,27 @@
 - A code block is opened on the same line as its definition.
 - A code block is ended on a separate line.
 - Lengthy conditions should jump to a new line, preceded by any accompanying operator.
+- Do not use public class fields, use properties instead.
+- Use the following order of contents within a class: 
+1. `const` fields
+1. fields
+1. properties
+1. constructors
+1. bound methods
+1. methods
 
 ### Naming Conventions
 
 _PascalCase, camelCase, snake_case, SCREAMING_SNAKE_CASE_
 - Class names use PascalCase.
 - Method names use PascalCase.
-- Variable names use ?.
-- Parameter names use?.
-- Field (class variable) names use ?.
-- Property (class variable with {}) names use ?.
-- `const` variable names use ?.
+- Variable names use camelCase.
+- Parameter names use camelCase.
+- Private field (class variable) names use camelCase.
+- Property (class variable with {}) names use PascalCase.
+- `const` variable names use SCREAMING_SNAKE_CASE.
+- Enum names use PascalCase.
+- Enum value names use SCREAMING_SNAKE_CASE.
 
 ## GitHub Guidelines
 
