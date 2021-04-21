@@ -20,7 +20,8 @@
 - A code block is opened on the same line as its definition.
 - A code block is ended on a separate line.
 - Lengthy conditions should jump to a new line, preceded by any accompanying operator.
-- Do not use public class fields, use properties instead.
+- Do not use `public` or `internal` class fields, use properties instead.
+- Do not use `private` or `protected` properties, use class fields instead.
 - Use the following order of contents within a class: 
 1. `const` fields
 1. Fields
@@ -36,7 +37,7 @@
 - Method names use PascalCase.
 - Variable names use camelCase.
 - Parameter names use camelCase.
-- Private field (class variable) names use camelCase.
+- Field (class variable) names use camelCase.
 - Property (class variable with {}) names use PascalCase.
 - `const` variable names use SCREAMING_SNAKE_CASE.
 - Enum names use PascalCase.
