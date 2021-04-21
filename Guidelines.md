@@ -23,15 +23,14 @@
 - Do not use public class fields, use properties instead.
 - Use the following order of contents within a class: 
 1. `const` fields
-1. fields
-1. properties
-1. constructors
-1. bound methods
-1. methods
+1. Fields
+1. Properties
+1. Constructors
+1. Bound methods (commands, events, etc.)
+1. Methods
 
 ### Naming Conventions
 
-_PascalCase, camelCase, snake_case, SCREAMING_SNAKE_CASE_
 - Class names use PascalCase.
 - Method names use PascalCase.
 - Variable names use camelCase.
