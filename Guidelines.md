@@ -9,6 +9,8 @@
 - If your code needs commenting, if possible, try to clarify the code without comments.
 - Rather than a `//TODO` comment, create a GitHub issue or a Taiga task.
 - Mark fields with `const` or `readonly` where possible.
+- Do not use `public` or `internal` class fields, use properties instead.
+- Do not use `private` or `protected` properties, use class fields instead.
 - A variable name should always describe its value. Aside from loop counters, ambiguous names such as `i` or `a` should be avoided. 
 - Use `static` only for `const` values or to handle external functionality like HTTP requests.
 - Bool variable names should always be confirming. Correct example: `something`, incorrect: `notSomething`.
@@ -18,10 +20,9 @@
 - A comma is always followed by a space.
 - Operators are always surrounded by spaces.
 - A code block is opened on the same line as its definition.
-- A code block is ended on a separate line.
+- A code block is ended on a separate line, unless it can end on its defining line.
 - Lengthy conditions should jump to a new line, preceded by any accompanying operator.
-- Do not use `public` or `internal` class fields, use properties instead.
-- Do not use `private` or `protected` properties, use class fields instead.
+- Horizontal scrolling through code should be avoided.
 - Use the following order of contents within a class: 
 1. `const` fields
 1. Fields
