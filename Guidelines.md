@@ -32,6 +32,7 @@
 ### Naming Conventions
 
 - Class names use PascalCase.
+- Interface names use PascalCase.
 - Method names use PascalCase.
 - Variable names use camelCase.
 - Parameter names use camelCase.
