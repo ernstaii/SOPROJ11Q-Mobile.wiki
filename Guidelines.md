@@ -17,6 +17,7 @@
 - Prefer condition-level `return` statements over root-level `return` statements. 
 - Avoid `return` statements not returning any value.
 - Avoid `continue`.
+- Do not leave `catch` blocks empty.
 - A comma is always followed by a space.
 - Operators are always surrounded by spaces.
 - A code block is opened on the same line as its definition.
@@ -55,6 +56,7 @@
 - 4 reviews are required to merge from dev into main.
 - 2 reviews are required from any branch into dev. (Excluding the code owner's review)
 - Coding guideline violations is a valid reason for rejection.
+- Debug code is a valid reason for rejection.
 - Reviews should come with useful feedback. Not just criticism.
 - Use the Code Highlight tool.
 - Merge conflicts should be solved by the merge request's owner.
